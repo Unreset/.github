@@ -1,4 +1,8 @@
-[![Unreset · New chat. Still us.](https://raw.githubusercontent.com/Unreset/.github/main/profile/unreset.png)](https://github.com/Unreset/Unreset)
+[![Unreset · Switch anything. Reset nothing.](https://raw.githubusercontent.com/Unreset/.github/main/profile/unreset.png)](https://github.com/Unreset/Unreset)
+
+# Switch anything. Reset nothing.
+
+**Your AI should grow with the times—not get reset by them.**
 
 [**Explore Unreset**](https://github.com/Unreset/Unreset)　·　[**Watch the 20-second demo**](https://unreset.app/en/#demo)　·　[**简体中文**](https://github.com/Unreset/Unreset/blob/main/README.zh-CN.md)
 
@@ -26,6 +30,6 @@ In our 24-question blind evaluation using conversations spanning 50 days, Unrese
 
 ---
 
-**新的对话，依然是我们。**　[中文官网](https://unreset.app/zh-CN/) · [六端接力实录](https://unreset.app/zh-CN/#demo) · [功能指南](https://github.com/Unreset/Unreset/blob/main/FEATURES.zh-CN.md) · [技术全文](https://github.com/Unreset/Unreset/blob/main/research/技术正文.md) · [创始人自述](https://github.com/Unreset/Unreset/blob/main/research/创始人自述.md)
+**一切可换，无需重来。**　[中文官网](https://unreset.app/zh-CN/) · [六端接力实录](https://unreset.app/zh-CN/#demo) · [功能指南](https://github.com/Unreset/Unreset/blob/main/FEATURES.zh-CN.md) · [技术全文](https://github.com/Unreset/Unreset/blob/main/research/技术正文.md) · [创始人自述](https://github.com/Unreset/Unreset/blob/main/research/创始人自述.md)
 
 [unreset.app](https://unreset.app/) · [support@unreset.app](mailto:support@unreset.app)
