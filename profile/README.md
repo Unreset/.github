@@ -10,7 +10,7 @@ Change a plan in one app. Open another and ask your AI what changed, why you cha
 
 **Unreset gives your AI long-term memory on your own computer.** The AI in the conversation writes and revises her own memories. She can go back to your exact words and reconsider what she learned from them. Connect the same role across chats, apps and accounts.
 
-**Windows x64 · Apple silicon Mac · No Docker or coding required**
+**Windows x64 · Apple silicon Mac (macOS 15+) · No Docker or coding required**
 
 [**Buy Unreset V1 · $9.90 early-bird price**](https://www.creem.io/payment/prod_6NwhP7bNa57sVBrmpye0Ej)　·　[Features](https://github.com/Unreset/Unreset/blob/main/FEATURES.md)　·　[Setup](https://unreset.app/en/#docs)
 
